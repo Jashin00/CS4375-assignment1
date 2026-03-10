@@ -1,3 +1,8 @@
+# Regarding word_embedding.zip
+
+The file word_embedding.pkl is provided as word_embedding.zip due to GitHub file size limits.
+Unzip word_embedding.zip before running rnn.py.
+
 # starter code
 
 Add the corresponding (one) line under the ``[to fill]`` in ``def forward()`` of the class for ffnn.py and rnn.py
